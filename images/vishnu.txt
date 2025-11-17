@@ -1,0 +1,10 @@
+Dear Dr. ____________,
+
+I'm Sanath Muralidhara, a highly motivated freshman at UT Austin studying ECE and trying to pursue robotics and lab research. I found you through _______ and took an interest in your research interests and work __________.
+
+I've worked with electronics and multiple programming languages throughout my high school and college career. From programming drones using Computer Vision, spearheading the design and programming process for my high school's VEX Robot, and currently working with ARM Assembly and C to program microcontrollers, I'm confident that I have the experience to help your team achieve your research goals. For a more complete overview, feel free to see the attached resume.
+
+I hope to have the opportunity to help you with your research during the summer and beyond. Thank you for your time and attention. Please feel free to contact me if you have any questions.
+
+Sincerely,
+
